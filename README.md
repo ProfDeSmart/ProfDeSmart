@@ -17,7 +17,4 @@ I enjoy exploring how systems work, solving practical problems, and turning idea
 ![](https://streak-stats.demolab.com/?user=ProfDeSmart&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ProfDeSmart&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
