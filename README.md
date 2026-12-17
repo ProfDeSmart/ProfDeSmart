@@ -1,6 +1,6 @@
 ## Hey, Edward here ✌️
 
-Computer Science undergraduate passionate about software development, technology, and cybersecurity. Currently building my skills in full-stack development, backend engineering, and database management through hands-on projects. <br/>
+I'm a Computer Science undergraduate passionate about software development, technology, and cybersecurity. Currently building my skills in full-stack development, backend engineering, and database management through hands-on projects. <br/>
 
 I enjoy exploring how systems work, solving practical problems, and turning ideas into functional applications. Always learning, experimenting, and working towards becoming a well-rounded software engineer with a strong foundation in cybersecurity.
 
