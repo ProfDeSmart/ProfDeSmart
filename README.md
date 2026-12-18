@@ -7,7 +7,7 @@ I enjoy exploring how systems work, solving practical problems, and turning idea
 
 
 
-## 🌐 Socials:
+## 🌐 Let's connect:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/edward.addae.165208) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prof_de_smart) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prof-de-smart-7188a9230) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@prof_de_smart) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/profdesmart) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@profdesmartOfficial) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jedwardaddae26@gmail.com) 
 
 # 💻 Tech Stack:
